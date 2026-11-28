@@ -1,0 +1,4 @@
+flowchart LR
+    PR["Pull Request"] --> Val["flowctl.cli validate"]
+    Val --> Comp["flowctl.cli compile"]
+    Comp --> Tests["unittest suite"]

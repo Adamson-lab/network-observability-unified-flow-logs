@@ -1,0 +1,4 @@
+collector_id: azure-nsg-flow-logs
+cloud_provider: azure
+default_region: westeurope
+flow_granularity_seconds: 60

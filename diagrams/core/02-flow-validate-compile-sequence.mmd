@@ -1,0 +1,16 @@
+sequenceDiagram
+    autonumber
+    participant Eng as Engineer or CI
+    participant CLI as flowctl.cli
+    participant Ledger as FlowAuditLedger
+    participant Gen as generated/
+
+    Eng->>CLI: validate flow-records/*.yaml
+    alt Invalid provider, protocol, action, port, or byte/window bounds
+        CLI-->>Eng: exit 1 with validation errors
+    else Valid unified flow records
+        CLI->>Gen: write sorted provider JSON & unified-flows.csv
+        CLI->>Ledger: append(normalized_flow_record)
+        Ledger-->>CLI: verified entry_hash
+        CLI-->>Eng: exit 0 with compilation summary
+    end

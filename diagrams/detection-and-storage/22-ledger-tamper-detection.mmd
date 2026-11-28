@@ -1,0 +1,3 @@
+flowchart LR
+    Mutate["Tamper with seq or hash"] --> Verify["FlowAuditLedger.verify()"]
+    Verify --> Alert["Returns (False, reason)"]

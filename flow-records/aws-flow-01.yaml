@@ -1,0 +1,12 @@
+flow_id: aws-fl-001
+cloud_provider: aws
+region: us-east-1
+src_ip: 10.10.1.14
+dst_ip: 198.51.100.42
+src_port: 51422
+dst_port: 443
+protocol: TCP
+action: ACCEPT
+bytes_transferred: 18500000
+packets_transferred: 14200
+window_seconds: 60

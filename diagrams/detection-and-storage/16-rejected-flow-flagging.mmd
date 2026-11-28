@@ -1,0 +1,4 @@
+flowchart LR
+    Rec["Flow Record"] --> Check{"action == REJECT?"}
+    Check -->|Yes| Flag["Add rejected_flow flag"]
+    Check -->|No| Skip["No reject flag"]

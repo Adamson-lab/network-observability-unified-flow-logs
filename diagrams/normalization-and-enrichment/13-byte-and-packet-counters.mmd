@@ -1,0 +1,4 @@
+flowchart LR
+    Counters["bytes_transferred, packets_transferred"] --> NonNeg{"Both >= 0?"}
+    NonNeg -->|Yes| Emit["Write Normalized JSON & CSV"]
+    NonNeg -->|No| Reject["Exit 1"]

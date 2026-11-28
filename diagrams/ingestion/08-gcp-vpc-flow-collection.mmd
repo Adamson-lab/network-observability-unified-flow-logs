@@ -1,0 +1,3 @@
+flowchart LR
+    GCE["GCP Subnets / GKE Pods"] --> VPCFlow["GCP VPC Flow Logs (5s)"]
+    VPCFlow --> Stage["flow-records/gcp-flow-*.yaml"]

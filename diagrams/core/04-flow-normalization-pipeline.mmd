@@ -1,0 +1,8 @@
+flowchart LR
+    Yaml["flow-records/*.yaml"] --> Parser["parse_flow_yaml"]
+    Parser --> Validator["validate_flow_record"]
+    Validator --> Anomaly["classify_flow_anomalies"]
+    Anomaly --> Compiler["compile_flows"]
+    Compiler --> ProvJson["generated/<provider>-vpc/*.json"]
+    Compiler --> Csv["generated/unified-reports/unified-flows.csv"]
+    Compiler --> Ledger["FlowAuditLedger"]

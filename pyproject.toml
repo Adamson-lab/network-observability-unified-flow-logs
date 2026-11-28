@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowctl"
+version = "0.1.0"
+description = "Unified multi-cloud VPC/NSG flow log validator, normalizer, top-talker/egress/anomaly analyzer, JSON/CSV exporter, and SHA-256 audit ledger"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+flowctl = "flowctl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

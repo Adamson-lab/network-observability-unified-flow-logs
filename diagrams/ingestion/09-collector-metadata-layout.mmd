@@ -1,0 +1,4 @@
+flowchart TB
+    C1["collectors/aws-vpc-flow-logs"] --> Bus["Unified Flow Schema"]
+    C2["collectors/azure-nsg-flow-logs"] --> Bus
+    C3["collectors/gcp-vpc-flow-logs"] --> Bus

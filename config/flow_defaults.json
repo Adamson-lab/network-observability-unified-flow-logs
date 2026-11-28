@@ -1,0 +1,9 @@
+{
+  "allowed_providers": ["aws", "azure", "gcp"],
+  "allowed_actions": ["ACCEPT", "REJECT"],
+  "allowed_protocols": ["TCP", "UDP", "ICMP"],
+  "high_egress_bytes_threshold": 10000000,
+  "max_src_port": 65535,
+  "max_dst_port": 65535,
+  "min_port": 0
+}

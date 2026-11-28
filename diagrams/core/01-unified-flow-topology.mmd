@@ -1,0 +1,25 @@
+flowchart TB
+    subgraph Sources["Multi-Cloud Flow Sources"]
+        AWS["AWS VPC Flow Logs (us-east-1)"]
+        Azure["Azure NSG Flow Logs (westeurope)"]
+        GCP["GCP VPC Flow Logs (us-central1)"]
+    end
+
+    subgraph Pipeline["Unified Flow Validator and Normalizer"]
+        Records["flow-records/*.yaml"]
+        CLI["flowctl.cli"]
+        Ledger["FlowAuditLedger"]
+        Records --> CLI
+        CLI --> Ledger
+    end
+
+    subgraph Outputs["Normalized JSON and CSV Exports"]
+        ProviderJson["generated/<provider>-vpc/*.json"]
+        UnifiedCsv["generated/unified-reports/unified-flows.csv"]
+        CLI --> ProviderJson
+        CLI --> UnifiedCsv
+    end
+
+    AWS --> Records
+    Azure --> Records
+    GCP --> Records

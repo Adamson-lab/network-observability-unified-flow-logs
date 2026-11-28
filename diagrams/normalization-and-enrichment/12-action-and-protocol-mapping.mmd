@@ -1,0 +1,4 @@
+flowchart TB
+    In["Provider Verdict & Proto"] --> Map{"In allowed sets?"}
+    Map -->|Yes| Keep["ACCEPT / REJECT & TCP/UDP/ICMP"]
+    Map -->|No| Err["Validation Error"]

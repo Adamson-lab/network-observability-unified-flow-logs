@@ -1,0 +1,17 @@
+{
+  "action": "REJECT",
+  "anomaly_flags": [
+    "rejected_flow"
+  ],
+  "bytes_transferred": 2400,
+  "cloud_provider": "aws",
+  "dst_ip": "203.0.113.19",
+  "dst_port": 22,
+  "flow_id": "aws-fl-002",
+  "packets_transferred": 30,
+  "protocol": "TCP",
+  "region": "us-east-1",
+  "src_ip": "10.10.2.88",
+  "src_port": 49810,
+  "window_seconds": 60
+}

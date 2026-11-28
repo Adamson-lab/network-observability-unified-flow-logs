@@ -1,0 +1,3 @@
+flowchart LR
+    Raw["Provider Flow Windows"] --> Align["Normalize window_seconds (1..3600)"]
+    Align --> Valid["validate_flow_record()"]

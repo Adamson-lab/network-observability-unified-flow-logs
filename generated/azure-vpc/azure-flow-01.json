@@ -1,0 +1,15 @@
+{
+  "action": "ACCEPT",
+  "anomaly_flags": [],
+  "bytes_transferred": 3200000,
+  "cloud_provider": "azure",
+  "dst_ip": "10.20.9.55",
+  "dst_port": 443,
+  "flow_id": "az-fl-001",
+  "packets_transferred": 2900,
+  "protocol": "TCP",
+  "region": "westeurope",
+  "src_ip": "10.20.4.19",
+  "src_port": 53110,
+  "window_seconds": 60
+}

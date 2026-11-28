@@ -1,0 +1,4 @@
+flowchart LR
+    Rec["Flow Record"] --> Check{"bytes_transferred >= 10,000,000?"}
+    Check -->|Yes| Flag["Add high_egress_volume flag"]
+    Check -->|No| Skip["Normal volume"]

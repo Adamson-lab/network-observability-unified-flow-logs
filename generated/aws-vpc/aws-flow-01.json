@@ -1,0 +1,17 @@
+{
+  "action": "ACCEPT",
+  "anomaly_flags": [
+    "high_egress_volume"
+  ],
+  "bytes_transferred": 18500000,
+  "cloud_provider": "aws",
+  "dst_ip": "198.51.100.42",
+  "dst_port": 443,
+  "flow_id": "aws-fl-001",
+  "packets_transferred": 14200,
+  "protocol": "TCP",
+  "region": "us-east-1",
+  "src_ip": "10.10.1.14",
+  "src_port": 51422,
+  "window_seconds": 60
+}

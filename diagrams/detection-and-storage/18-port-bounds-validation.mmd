@@ -1,0 +1,4 @@
+flowchart LR
+    Port["src_port / dst_port"] --> Range{"0 <= port <= 65535?"}
+    Range -->|Yes| Pass["Valid Port"]
+    Range -->|No| Fail["Validation Error"]

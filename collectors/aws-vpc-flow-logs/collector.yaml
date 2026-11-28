@@ -1,0 +1,4 @@
+collector_id: aws-vpc-flow-logs
+cloud_provider: aws
+default_region: us-east-1
+flow_granularity_seconds: 60

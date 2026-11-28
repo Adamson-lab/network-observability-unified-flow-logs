@@ -1,0 +1,12 @@
+flow_id: gcp-fl-002
+cloud_provider: gcp
+region: us-central1
+src_ip: 10.30.6.25
+dst_ip: 198.51.100.99
+src_port: 58901
+dst_port: 3389
+protocol: TCP
+action: REJECT
+bytes_transferred: 1800
+packets_transferred: 22
+window_seconds: 60

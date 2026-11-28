@@ -1,0 +1,12 @@
+flow_id: az-fl-001
+cloud_provider: azure
+region: westeurope
+src_ip: 10.20.4.19
+dst_ip: 10.20.9.55
+src_port: 53110
+dst_port: 443
+protocol: TCP
+action: ACCEPT
+bytes_transferred: 3200000
+packets_transferred: 2900
+window_seconds: 60

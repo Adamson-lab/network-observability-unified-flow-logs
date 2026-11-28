@@ -1,0 +1,3 @@
+flowchart LR
+    ENI["AWS ENI Traffic"] --> FlowLog["VPC Flow Logs (60s)"]
+    FlowLog --> Stage["flow-records/aws-flow-*.yaml"]

@@ -1,0 +1,17 @@
+{
+  "action": "REJECT",
+  "anomaly_flags": [
+    "rejected_flow"
+  ],
+  "bytes_transferred": 1800,
+  "cloud_provider": "gcp",
+  "dst_ip": "198.51.100.99",
+  "dst_port": 3389,
+  "flow_id": "gcp-fl-002",
+  "packets_transferred": 22,
+  "protocol": "TCP",
+  "region": "us-central1",
+  "src_ip": "10.30.6.25",
+  "src_port": 58901,
+  "window_seconds": 60
+}

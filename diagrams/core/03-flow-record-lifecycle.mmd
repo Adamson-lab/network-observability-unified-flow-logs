@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Ingested
+    Ingested --> Validated: validate_flow_record() ok
+    Ingested --> Rejected: schema or range check fails
+    Validated --> Normalized: compile_flows() writes JSON & CSV
+    Normalized --> Audited: FlowAuditLedger.verify() ok
+    Rejected --> [*]
+    Audited --> [*]

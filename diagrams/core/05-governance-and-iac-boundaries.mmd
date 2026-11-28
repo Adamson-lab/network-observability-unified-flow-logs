@@ -1,0 +1,21 @@
+flowchart TB
+    subgraph GovernancePlane["Config, Schema, and Policy"]
+        Cfg["config/flow_defaults.json"]
+        Schema["schema/unified_flow_record.schema.json"]
+        Doc["scripts/doctor.py"]
+        Rego["policies/flow_observability.rego"]
+    end
+
+    subgraph TerraformPlane["Terraform Modules and Stack"]
+        IngMod["infra/modules/flow-ingestion-bus"]
+        LakeMod["infra/modules/flow-storage-lake"]
+        AlertMod["infra/modules/flow-alerting-pipeline"]
+        Stack["infra/stacks/unified-flow-observability"]
+        IngMod --> Stack
+        LakeMod --> Stack
+        AlertMod --> Stack
+    end
+
+    Doc --> Cfg
+    Doc --> Schema
+    Rego -.->|"Policy rule reference"| AlertMod

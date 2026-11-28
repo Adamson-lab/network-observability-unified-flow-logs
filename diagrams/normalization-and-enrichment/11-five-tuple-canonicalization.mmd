@@ -1,0 +1,3 @@
+flowchart LR
+    Tuple["src_ip, dst_ip, src_port, dst_port, protocol"] --> Canon["Unified Flow Record"]
+    Canon --> Out["generated/<provider>-vpc/*.json"]

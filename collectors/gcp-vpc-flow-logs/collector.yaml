@@ -1,0 +1,4 @@
+collector_id: gcp-vpc-flow-logs
+cloud_provider: gcp
+default_region: us-central1
+flow_granularity_seconds: 5

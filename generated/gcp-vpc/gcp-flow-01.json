@@ -1,0 +1,17 @@
+{
+  "action": "ACCEPT",
+  "anomaly_flags": [
+    "high_egress_volume"
+  ],
+  "bytes_transferred": 14200000,
+  "cloud_provider": "gcp",
+  "dst_ip": "192.0.2.77",
+  "dst_port": 8443,
+  "flow_id": "gcp-fl-001",
+  "packets_transferred": 11800,
+  "protocol": "TCP",
+  "region": "us-central1",
+  "src_ip": "10.30.3.12",
+  "src_port": 44210,
+  "window_seconds": 60
+}

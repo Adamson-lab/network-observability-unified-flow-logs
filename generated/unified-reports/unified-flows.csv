@@ -1,0 +1,6 @@
+flow_id,cloud_provider,region,src_ip,dst_ip,src_port,dst_port,protocol,action,bytes_transferred,packets_transferred,window_seconds,anomaly_flags
+aws-fl-001,aws,us-east-1,10.10.1.14,198.51.100.42,51422,443,TCP,ACCEPT,18500000,14200,60,high_egress_volume
+aws-fl-002,aws,us-east-1,10.10.2.88,203.0.113.19,49810,22,TCP,REJECT,2400,30,60,rejected_flow
+az-fl-001,azure,westeurope,10.20.4.19,10.20.9.55,53110,443,TCP,ACCEPT,3200000,2900,60,
+gcp-fl-001,gcp,us-central1,10.30.3.12,192.0.2.77,44210,8443,TCP,ACCEPT,14200000,11800,60,high_egress_volume
+gcp-fl-002,gcp,us-central1,10.30.6.25,198.51.100.99,58901,3389,TCP,REJECT,1800,22,60,rejected_flow
